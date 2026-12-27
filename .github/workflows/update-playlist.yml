@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: refresh-iptv-playlist
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -24,17 +24,17 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Build consolidated playlist
+      - name: Build and check consolidated playlist
         run: python build_playlist.py
 
-      - name: Commit updated playlist
+      - name: Commit updated playlist and health report
         run: |
-          git add playlist.m3u
+          git add playlist.m3u stream_check_state.json broken_channels.txt
           if git diff --cached --quiet; then
-            echo "Playlist is unchanged."
+            echo "Playlist and health report are unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh consolidated IPTV playlist"
+          git commit -m "Refresh and check IPTV playlist"
           git push
