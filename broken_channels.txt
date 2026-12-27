@@ -1,0 +1,4 @@
+IPTV channels excluded after two consecutive definitive failures
+A channel can return automatically if it is no longer present in this report on a later refresh.
+
+No channels were excluded in this refresh.
