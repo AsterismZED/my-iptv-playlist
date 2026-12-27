@@ -45,7 +45,7 @@ FOLDED_GROUPS = {
     "weather": "Entertainment",
 }
 
-GROUP_RE = re.compile(r'(?i)(group-title\\s*=\\s*")([^"]*)(")')
+GROUP_RE = re.compile(r'(?i)(group-title\s*=\s*")([^"]*)(")')
 
 
 def normalize_group(raw_group: str) -> str:
@@ -64,7 +64,7 @@ def main() -> None:
     with urlopen(request, timeout=60) as response:
         content = response.read().decode("utf-8-sig")
 
-    lines = content.replace("\\r\\n", "\\n").replace("\\r", "\\n").split("\\n")
+    lines = content.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     if not lines or not lines[0].lstrip().startswith("#EXTM3U"):
         raise RuntimeError("The source did not return a valid M3U playlist.")
 
@@ -92,7 +92,7 @@ def main() -> None:
     if channel_headers == 0:
         raise RuntimeError("The downloaded playlist contains no channel entries.")
 
-    OUTPUT_FILE.write_text("\\n".join(output).rstrip() + "\\n", encoding="utf-8")
+    OUTPUT_FILE.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
     print(f"Wrote {channel_headers} channel entries to {OUTPUT_FILE}.")
     for group in (
         "Business", "Comedy", "Cooking", "Documentary", "Entertainment",
