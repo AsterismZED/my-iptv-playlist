@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a regrouped English IPTV playlist and conservatively filter dead streams."""
+"""Build a regrouped English IPTV playlist and filter failed / geo-blocked streams."""
 
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -17,7 +17,9 @@ STATE_FILE = Path("stream_check_state.json")
 REPORT_FILE = Path("broken_channels.txt")
 MAX_WORKERS = 16
 TIMEOUT_SECONDS = 10
-FAILURES_BEFORE_REMOVAL = 2
+FAILURES_BEFORE_REMOVAL = 1
+GEO_BLOCKED_RE = re.compile(r"geo[\s_-]*blocked", re.IGNORECASE)
+US_UK_TVG_ID_RE = re.compile(r'(?i)tvg-id="[^"]+\.(?:us|uk)(?:@[^"]*)?"')
 
 DIRECT_GROUPS = {
     "business": "Business", "animation": "Animation", "comedy": "Comedy",
@@ -47,6 +49,22 @@ def normalize_group(raw_group: str) -> str:
         if category in FOLDED_GROUPS:
             return FOLDED_GROUPS[category]
     return "Undefined"
+
+
+def geo_blocked_reason(header: str) -> str | None:
+    """Exclude explicitly geo-blocked channels identified as US or UK."""
+    if not GEO_BLOCKED_RE.search(header):
+        return None
+    match = US_UK_TVG_ID_RE.search(header)
+    if not match:
+        return None
+    country = "US" if re.search(r"\\.us(?:@|\")", match.group(0), re.IGNORECASE) else "UK"
+    return f"Geo-blocked channel with {country} tvg-id"
+
+
+def channel_name(header: str) -> str:
+    """Extract the display name after the final EXTINF attribute separator."""
+    return header.rsplit(",", 1)[-1].strip()
 
 
 def load_state() -> dict:
@@ -151,7 +169,7 @@ def main() -> None:
             else:
                 header = header[:comma] + f' group-title="{group}"' + header[comma:]
         block[0] = header
-        channels.append((block, stream_url, header))
+        channels.append((block, stream_url, header, geo_blocked_reason(header)))
 
     print(f"Checking {len(urls)} unique stream URLs using up to {MAX_WORKERS} workers...")
     results = {}
@@ -171,7 +189,12 @@ def main() -> None:
     counts = Counter()
     checked_bad = checked_good = checked_unknown = 0
 
-    for block, stream_url, header in channels:
+    for block, stream_url, header, geo_reason in channels:
+        name = channel_name(header)
+        if geo_reason:
+            removed.append((name, stream_url or "No stream URL", geo_reason))
+            continue
+
         status, reason = results.get(stream_url, ("unknown", "no HTTP URL to check"))
         streak = 0
         if stream_url and status == "bad":
@@ -184,7 +207,6 @@ def main() -> None:
             checked_unknown += 1
 
         if stream_url and status == "bad" and streak >= FAILURES_BEFORE_REMOVAL:
-            name = header.split(",", 1)[-1].strip()
             removed.append((name, stream_url, reason))
             continue
 
@@ -203,8 +225,9 @@ def main() -> None:
     STATE_FILE.write_text(json.dumps(new_state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     report = [
-        "IPTV channels excluded after two consecutive definitive failures",
-        "A channel can return automatically if it is no longer present in this report on a later refresh.",
+        "IPTV channels excluded in the latest playlist refresh",
+        "Removal reasons include explicit US/UK geo-block tags and definitive stream failures.",
+        "This is a per-run report, not a permanent archive.",
         "",
     ]
     if removed:
@@ -216,7 +239,7 @@ def main() -> None:
 
     print(f"Original channels: {len(channels)}")
     print(f"Kept channels: {len(output_blocks)}")
-    print(f"Excluded after repeat failures: {len(removed)}")
+    print(f"Excluded (geo-blocked or definitive stream failure): {len(removed)}")
     print(f"Checks: {checked_good} passed, {checked_bad} definitive failures, {checked_unknown} inconclusive")
     print(f"Wrote {OUTPUT_FILE}, {STATE_FILE}, and {REPORT_FILE}.")
 
