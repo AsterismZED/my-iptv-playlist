@@ -234,7 +234,7 @@ def main() -> None:
     ]
     new_entries = []
     for name, url, reason in removed:
-        entry = f"Channel: {name}\\nReason: {reason}\\nURL: {url}"
+        entry = f"Channel: {name}\nReason: {reason}\nURL: {url}"
         if entry not in previous_report:
             new_entries.append(entry)
 
@@ -243,7 +243,7 @@ def main() -> None:
         report.extend(["New exclusions:"] + new_entries)
     else:
         report.append("No new exclusions this refresh.")
-    REPORT_FILE.write_text("\\n".join(report).rstrip() + "\\n", encoding="utf-8")
+    REPORT_FILE.write_text("\n".join(report).rstrip() + "\n", encoding="utf-8")
 
     print(f"Original channels: {len(channels)}")
     print(f"Kept channels: {len(output_blocks)}")
