@@ -1033,3 +1033,12 @@ URL: https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
 Channel: WSOC Now (1080p) [Geo-blocked]
 Reason: Geo-blocked channel with US tvg-id
 URL: https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
+
+Refresh: 2026-12-28 17:23 UTC
+New exclusions:
+Channel: People Are Awesome (1080p)
+Reason: HTTP 404
+URL: https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
+Channel: Toonami Aftermath (480p)
+Reason: HTTP 404
+URL: http://api.toonamiaftermath.com:3000/est/playlist.m3u8
