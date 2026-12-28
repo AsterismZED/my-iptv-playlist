@@ -448,3 +448,588 @@ URL: https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
 Channel: Zainabia Channel
 Reason: HTTP 404
 URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+
+Refresh: 2026-12-28 17:12 UTC
+New exclusions:
+Channel: 3TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
+Channel: ABC WBAY-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c54-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c54-amgplt0022/playlist.m3u8
+Channel: ABC WFTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
+Channel: ABC WSB-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8
+Channel: ABC WWSB (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c30-amgplt0022/playlist.m3u8
+Channel: Adult Swim (720p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+Channel: Adult Swim West (720p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
+Channel: Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
+Channel: Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
+Channel: Adult Swim Channel 5 (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
+Channel: Adult Swim Dream Corp LLC (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8
+Channel: Adult Swim Infomercials (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
+Channel: Adult Swim Last Stream On The Left (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+Channel: Adult Swim Metalocalypse (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
+Channel: Adult Swim Off The Air (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
+Channel: Adult Swim Primal (1080p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
+Channel: Adult Swim Rick and Morty (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
+Channel: Adult Swim Robot Chicken (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8
+Channel: Adult Swim Samurai Jack (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8
+Channel: Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8
+Channel: Adult Swim The Venture Bros (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
+Channel: Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
+Channel: Akaal Channel (396p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
+Channel: Animation+ (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
+Channel: BBC One Channel Islands (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.mpd
+Channel: BBC One East (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.mpd
+Channel: BBC One East Midlands (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.mpd
+Channel: BBC One East Midlands HD [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/hevc_iptv_mse_v0.mpd
+Channel: BBC One North East & Cumbria (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/pc_hd_abr_v2.mpd
+Channel: BBC One North East & Cumbria HD [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/hevc_iptv_mse_v0.mpd
+Channel: BBC One North West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/pc_hd_abr_v2.mpd
+Channel: BBC One North West HD [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/hevc_iptv_mse_v0.mpd
+Channel: BBC One Northern Ireland (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/pc_hd_abr_v2.mpd
+Channel: BBC One Northern Ireland HD [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/hevc_iptv_mse_v0.mpd
+Channel: BBC One Scotland (540p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8
+Channel: BBC One Scotland HD (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.mpd
+Channel: BBC One South (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.mpd
+Channel: BBC One South East (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.mpd
+Channel: BBC One South West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.mpd
+Channel: BBC One Wales (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.mpd
+Channel: BBC One West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd
+Channel: BBC One West Midlands (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.mpd
+Channel: BBC One Yorkshire (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/pc_hd_abr_v2.mpd
+Channel: BBC One Yorkshire HD (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_yorkshire/pc_hd_abr_v2.mpd
+Channel: BBC Parliament (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 1 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:red_button_one/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 2 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 3 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_003/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 4 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_004/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 5 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_005/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 6 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_006/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 7 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_007/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 8 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_008/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 9 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_009/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 10 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_010/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 11 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_011/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 12 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_012/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 13 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_013/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 14 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_014/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 15 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_015/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 16 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_016/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 17 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_017/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 18 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_018/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 19 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_019/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 20 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_020/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 21 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_021/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 22 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_022/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 23 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd
+Channel: BBC Red Button 24 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd
+Channel: BBC Scotland (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd
+Channel: BBC Two Northern Ireland (540p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8
+Channel: BBC Two Northern Ireland HD (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/iptv_hd_abr_v1.mpd
+Channel: BBC Two Wales (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_wales_digital/iptv_hd_abr_v1.mpd
+Channel: Billiard TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
+Channel: Blaze (576p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
+Channel: Capuchin TV
+Reason: HTTP 404
+URL: https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
+Channel: Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+Channel: Cartoon Network (United States) West (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://212.5.144.156:8080/cartoon/index.m3u8
+Channel: CBBC (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd
+Channel: CBeebies (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd
+Channel: CBS KMOV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8
+Channel: CBS KOLD-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
+Channel: CBS WANF (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
+Channel: CBS WDBJ (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
+Channel: CBS WFSB (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c55-amgplt0022/playlist.m3u8
+Channel: CBS WKYT-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c38-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c38-amgplt0022/playlist.m3u8
+Channel: CBS WVLT-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c37-amgplt0022/playlist.m3u8
+Channel: Celebrity Name Game (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
+Channel: Cinevault 80s (540p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+Channel: Cinevault Westerns (540p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+Channel: City of Fairfield Channel 26 (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8
+Channel: CityTV San Diego (360p)
+Reason: HTTP 404
+URL: https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/sandiego/G1826_005/playlist.m3u8
+Channel: Clarity 4K (2160p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-qyrvophnifz47.akamaized.net/Clarity_4K.m3u8
+Channel: CLTV 36 (720p) [Not 24/7]
+Reason: HTTP 404
+URL: https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
+Channel: CNN HD (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://212.5.144.156:8080/cnn/index.m3u8
+Channel: CNN Headlines (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+Channel: CNN Headlines New Zealand (576p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
+Channel: Cold Case Files (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+Channel: CommunityTV Channel 189 (360p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8
+Channel: Contra Costa TV [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8
+Channel: Da Vinci Asia Vietnam (1080p)
+Reason: HTTP 404
+URL: https://vmttv.dpdns.org/tv360?id=davinci-hd
+Channel: Designated Survivor (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
+Channel: Disney Channel (United States) (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://212.5.144.156:8080/disney/index.m3u8
+Channel: Dog Whisperer (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
+Channel: Ebony TV by Lionsgate (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+Channel: Electric Now (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8
+Channel: EWTN (United States) (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
+Channel: FilmRise Forensic Files (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
+Channel: FNX KVCR-DT [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8
+Channel: Fox KMSP-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
+Channel: Fox KVVU-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8
+Channel: Fox WALA-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8
+Channel: Fox WBRC (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8
+Channel: Fox WFXT (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
+Channel: Fox WHNS (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8
+Channel: Fox WVUE-DT (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8
+Channel: Fox WXIX-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8
+Channel: Fox Weather WFLD (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
+Channel: Glendale TV (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8
+Channel: Golf Channel (United States) (576p)
+Reason: HTTP 404
+URL: https://tvsen6.aynaott.com/golfchannel/index.m3u8
+Channel: GoTraveler (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8
+Channel: Guardian Talk Radio (1080p)
+Reason: HTTP 404
+URL: https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8
+Channel: Hala London (1080p)
+Reason: HTTP 404
+URL: https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+Channel: Hallmark Mystery (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://41.205.93.154/HALLMARK/index.m3u8
+Channel: Hasbro Legends (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
+Channel: HerSphere (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
+Channel: HKTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8
+Channel: InTouch+ (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
+Channel: Investigation Discovery (United States) (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://212.5.144.156:8080/id/index.m3u8
+Channel: JEMR TV (1080p) [Geo-blocked]
+Reason: HTTP 404
+URL: https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
+Channel: JimJam Europe (720p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: http://212.5.144.156:8080/jimjam/index.m3u8
+Channel: Judge Faith (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
+Channel: Kevin Hart's LOL! Network (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8
+Channel: KFON TV (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8
+Channel: Laff More (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv/playlist.m3u8
+Channel: LATV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-cineverseus/playlist.m3u8
+Channel: Lixdof TV (720p)
+Reason: HTTP 404
+URL: https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
+Channel: Love Thy Neighbor (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
+Channel: MBC 1 USA (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+Channel: MBC 3 USA (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+Channel: Mindanow Network (1080p)
+Reason: HTTP 404
+URL: https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
+Channel: MNT KCTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8
+Channel: MNT KPTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8
+Channel: My Cinema [Geo-blocked]
+Reason: DNS lookup failed
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8
+Channel: My Cinema Europe [Geo-blocked]
+Reason: DNS lookup failed
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
+Channel: My Family [Geo-blocked]
+Reason: DNS lookup failed
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8
+Channel: NBC WMC-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c58-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c58-amgplt0022/playlist.m3u8
+Channel: NBC WSMV-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c45-amgplt0022/playlist.m3u8
+Channel: NCTV79 (1080p)
+Reason: HTTP 404
+URL: https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+Channel: News12+ Connecticut (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8
+Channel: News12+ Hudson Valley (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
+Channel: News12+ Long Island (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
+Channel: News12+ New Jersey (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8
+Channel: News12+ New York (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
+Channel: News12 Bronx (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https
+Channel: News12 Brooklyn (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https
+Channel: News12 Connecticut (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https
+Channel: News12 Hudson Valley (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https
+Channel: News12 Long Island (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https
+Channel: News12 New Jersey (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https
+Channel: News12 Westchester (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https
+Channel: PBS (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pbs.lls.cdn.pbs.org/est/index.m3u8
+Channel: PBS KETS [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
+Channel: PBS KMOS-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
+Channel: PBS KUON-TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://kuondt.lls.pbs.org/out/v1/91d8b5ffc5c1453c8a621508a07749a6/index.m3u8
+Channel: PBS Retro (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+Channel: Pickleball TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+Channel: Pop Up (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8
+Channel: Popular Science (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+Channel: Pure Flix TV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
+Channel: Retro TV (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
+Channel: REV'N Action (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
+Channel: S4C (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+Channel: Samsung Wildlife (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
+Channel: Shalom World Australia (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8
+Channel: Space Science Now (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8
+Channel: TBS (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+Channel: TBS West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+Channel: TCM (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+Channel: TCM West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+Channel: The CW WWBT (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
+Channel: The Doctors (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8
+Channel: TMZ (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
+Channel: TNT (United States) (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: http://212.5.144.156/tnt/index.m3u8
+Channel: TNT (United States) West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+Channel: Together TV [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
+Channel: Toronto 360 TV (720p) [Not 24/7]
+Reason: HTTP 404
+URL: http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
+Channel: Tribeca Channel (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
+Channel: True Crime Network (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8
+Channel: truTV (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
+Channel: truTV West (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+Channel: VTV1 HD (720p)
+Reason: HTTP 404
+URL: https://dethich.pw/vtv1/index.m3u8
+Channel: Wired2FishTV (720p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
+Channel: WSOC Now (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
