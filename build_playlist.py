@@ -10,6 +10,7 @@ import json
 import re
 import socket
 import sys
+from datetime import datetime, timezone
 
 SOURCE_URL = "https://iptv-org.github.io/iptv/languages/eng.m3u"
 OUTPUT_FILE = Path("playlist.m3u")
@@ -58,7 +59,7 @@ def geo_blocked_reason(header: str) -> str | None:
     match = US_UK_TVG_ID_RE.search(header)
     if not match:
         return None
-    country = "US" if re.search(r"\\.us(?:@|\")", match.group(0), re.IGNORECASE) else "UK"
+    country = "US" if re.search(r"\.us(?:@|\")", match.group(0), re.IGNORECASE) else "UK"
     return f"Geo-blocked channel with {country} tvg-id"
 
 
@@ -224,18 +225,25 @@ def main() -> None:
     )
     STATE_FILE.write_text(json.dumps(new_state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
-    report = [
-        "IPTV channels excluded in the latest playlist refresh",
-        "Removal reasons include explicit US/UK geo-block tags and definitive stream failures.",
-        "This is a per-run report, not a permanent archive.",
-        "",
+    # Keep a cumulative, de-duplicated audit log so earlier removals remain reviewable.
+    previous_report = REPORT_FILE.read_text(encoding="utf-8") if REPORT_FILE.exists() else ""
+    report = previous_report.rstrip().splitlines() if previous_report.strip() else [
+        "IPTV channel exclusion log",
+        "Includes explicit US/UK geo-block tags and definitive stream failures.",
+        "Entries are retained across daily refreshes for manual review.",
     ]
-    if removed:
-        for name, url, reason in removed:
-            report.extend([f"Channel: {name}", f"Reason: {reason}", f"URL: {url}", ""])
+    new_entries = []
+    for name, url, reason in removed:
+        entry = f"Channel: {name}\\nReason: {reason}\\nURL: {url}"
+        if entry not in previous_report:
+            new_entries.append(entry)
+
+    report.extend(["", f"Refresh: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}"])
+    if new_entries:
+        report.extend(["New exclusions:"] + new_entries)
     else:
-        report.append("No channels were excluded in this refresh.")
-    REPORT_FILE.write_text("\n".join(report).rstrip() + "\n", encoding="utf-8")
+        report.append("No new exclusions this refresh.")
+    REPORT_FILE.write_text("\\n".join(report).rstrip() + "\\n", encoding="utf-8")
 
     print(f"Original channels: {len(channels)}")
     print(f"Kept channels: {len(output_blocks)}")
