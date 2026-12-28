@@ -1042,3 +1042,111 @@ URL: https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 Channel: Toonami Aftermath (480p)
 Reason: HTTP 404
 URL: http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+
+Refresh: 2026-12-28 18:37 UTC
+New exclusions:
+Channel: BTL TV (Netherlands) (1080p)
+Reason: Likely non-English regional feed (Netherlands; tvg-id .nl)
+URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Channel: Channel S (Bangladesh) (720p)
+Reason: HTTP 404
+URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+Channel: Channel S (United Kingdom) (576p)
+Reason: HTTP 404
+URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
+Channel: Crime + Investigation (Romania)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
+Channel: Disney Channel (Bulgaria) (576i)
+Reason: Likely non-English regional feed (Bulgaria; tvg-id .bg)
+URL: http://87.120.179.187:8000/play/a010
+Channel: Disney Channel (Japan)
+Reason: Likely non-English regional feed (Japan; tvg-id .jp)
+URL: http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+Channel: Disney Junior (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+Channel: DMAX (Italy) (1080p)
+Reason: Likely non-English regional feed (Italy; tvg-id .it)
+URL: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+Channel: DMAX (Italy) HD (720p)
+Reason: Likely non-English regional feed (Italy; tvg-id .it)
+URL: http://102.129.186.182:81/dmax/index.m3u8
+Channel: Food Network (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
+Channel: HGTV (Italy) (1080p)
+Reason: Likely non-English regional feed (Italy; tvg-id .it)
+URL: https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+Channel: HGTV (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
+Channel: Investigation Discovery (Hungary)
+Reason: Likely non-English regional feed (Hungary; tvg-id .hu)
+URL: http://88.212.7.14/live/id_hun/index.m3u8
+Channel: Kantipur TV
+Reason: HTTP 404
+URL: https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
+Channel: Minimax (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
+Channel: MTV (Germany)
+Reason: Likely non-English regional feed (Germany; tvg-id .de)
+URL: https://ma.anixa.tv/clips/stream/mtv/playlist.php
+Channel: MTV (Japan)
+Reason: Likely non-English regional feed (Japan; tvg-id .jp)
+URL: http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+Channel: National Geographic (Bulgaria)
+Reason: Likely non-English regional feed (Bulgaria; tvg-id .bg)
+URL: http://213.91.179.28:8000/play/a0ct
+Channel: National Geographic (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
+Channel: Nick Jr. (Germany)
+Reason: Likely non-English regional feed (Germany; tvg-id .de)
+URL: http://94.130.48.67:8042/stream/111/index.m3u8
+Channel: Nick Jr. (Italy) (720p)
+Reason: Likely non-English regional feed (Italy; tvg-id .it)
+URL: http://102.129.186.182:81/nick/index.m3u8
+Channel: Nick Jr. (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: http://91.235.165.117:8001/play/a038/index.m3u8
+Channel: Nickelodeon (Germany)
+Reason: Likely non-English regional feed (Germany; tvg-id .de)
+URL: https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
+Channel: Nickelodeon (Netherlands) HD (1080i)
+Reason: Likely non-English regional feed (Netherlands; tvg-id .nl)
+URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+Channel: Nicktoons (Romania) (576p)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: http://91.235.165.117:8001/play/a061/index.m3u8
+Channel: Spirit TV (720p) [Not 24/7]
+Reason: DNS lookup failed
+URL: https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+Channel: Star Channel (Bulgaria)
+Reason: Likely non-English regional feed (Bulgaria; tvg-id .bg)
+URL: http://213.91.179.28:8000/play/a0c9
+Channel: TLC (Hungary)
+Reason: Likely non-English regional feed (Hungary; tvg-id .hu)
+URL: http://88.212.7.14/live/tlc_hungary/index.m3u8
+Channel: TV1 (Malaysia) (1080p)
+Reason: Likely non-English regional feed (Malaysia; tvg-id .my)
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
+Channel: TV2 (Malaysia) (1080p)
+Reason: Likely non-English regional feed (Malaysia; tvg-id .my)
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+Channel: Viasat Kino (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: http://91.235.165.117:8001/play/a055/index.m3u8
+Channel: Viasat Kino (Ukraine)
+Reason: Likely non-English regional feed (Ukraine; tvg-id .ua)
+URL: http://138.201.201.47/playlist.php?id=viasat_kino
+Channel: Viasat Kino (Ukraine) Balkan (1080p)
+Reason: Likely non-English regional feed (Ukraine; tvg-id .ua)
+URL: http://176.61.157.250/TV1000/index.m3u8
+Channel: Warner TV (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: http://91.235.165.117:8001/play/a08h/index.m3u8
+Channel: World Harvest TV (360p)
+Reason: HTTP 404
+URL: https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
