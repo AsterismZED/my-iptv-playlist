@@ -22,6 +22,26 @@ FAILURES_BEFORE_REMOVAL = 1
 GEO_BLOCKED_RE = re.compile(r"geo[\s_-]*blocked", re.IGNORECASE)
 US_UK_TVG_ID_RE = re.compile(r'(?i)tvg-id="[^"]+\.(?:us|uk)(?:@[^"]*)?"')
 
+# Conservative list of localized markets. Country codes alone are not enough:
+# require the display name to identify the same market, and retain explicit
+# GB/UK English variants.
+NON_ENGLISH_MARKETS = {
+    "de": "Germany", "at": "Austria", "ch": "Switzerland",
+    "nl": "Netherlands", "be": "Belgium", "fr": "France",
+    "es": "Spain", "it": "Italy", "pt": "Portugal",
+    "br": "Brazil", "mx": "Mexico", "ar": "Argentina",
+    "tr": "Turkey", "pl": "Poland", "cz": "Czechia",
+    "sk": "Slovakia", "hu": "Hungary", "ro": "Romania",
+    "bg": "Bulgaria", "gr": "Greece", "ru": "Russia",
+    "ua": "Ukraine", "il": "Israel", "jp": "Japan",
+    "kr": "South Korea", "cn": "China", "tw": "Taiwan",
+    "th": "Thailand", "vn": "Vietnam", "id": "Indonesia",
+    "my": "Malaysia", "ph": "Philippines", "sa": "Saudi Arabia",
+    "ae": "United Arab Emirates", "eg": "Egypt",
+}
+TVG_ID_RE = re.compile(r'(?i)tvg-id="([^"]+)"')
+ENGLISH_FEED_RE = re.compile(r'(?i)(?:@(?:GB|UK)(?:\b|$)|\b(?:English|ENG)\b)')
+
 DIRECT_GROUPS = {
     "business": "Business", "animation": "Animation", "comedy": "Comedy",
     "cooking": "Cooking", "documentary": "Documentary",
@@ -67,6 +87,26 @@ def channel_name(header: str) -> str:
     """Extract the display name after the final EXTINF attribute separator."""
     return header.rsplit(",", 1)[-1].strip()
 
+
+def non_english_reason(header: str) -> str | None:
+    """Exclude clearly localized country feeds, but retain identified English variants."""
+    if ENGLISH_FEED_RE.search(header):
+        return None
+    match = TVG_ID_RE.search(header)
+    if not match:
+        return None
+    tvg_id = match.group(1)
+    country_match = re.search(r'\.([a-z]{2})(?:@|$)', tvg_id, re.IGNORECASE)
+    if not country_match:
+        return None
+    code = country_match.group(1).lower()
+    market = NON_ENGLISH_MARKETS.get(code)
+    if not market:
+        return None
+    name = channel_name(header)
+    if not re.search(rf'\({re.escape(market)}\)', name, re.IGNORECASE):
+        return None
+    return f"Likely non-English regional feed ({market}; tvg-id .{code})"
 
 def load_state() -> dict:
     if not STATE_FILE.exists():
@@ -170,7 +210,7 @@ def main() -> None:
             else:
                 header = header[:comma] + f' group-title="{group}"' + header[comma:]
         block[0] = header
-        channels.append((block, stream_url, header, geo_blocked_reason(header)))
+        channels.append((block, stream_url, header, geo_blocked_reason(header), non_english_reason(header)))
 
     print(f"Checking {len(urls)} unique stream URLs using up to {MAX_WORKERS} workers...")
     results = {}
@@ -190,10 +230,13 @@ def main() -> None:
     counts = Counter()
     checked_bad = checked_good = checked_unknown = 0
 
-    for block, stream_url, header, geo_reason in channels:
+    for block, stream_url, header, geo_reason, language_reason in channels:
         name = channel_name(header)
         if geo_reason:
             removed.append((name, stream_url or "No stream URL", geo_reason))
+            continue
+        if language_reason:
+            removed.append((name, stream_url or "No stream URL", language_reason))
             continue
 
         status, reason = results.get(stream_url, ("unknown", "no HTTP URL to check"))
@@ -229,7 +272,7 @@ def main() -> None:
     previous_report = REPORT_FILE.read_text(encoding="utf-8") if REPORT_FILE.exists() else ""
     report = previous_report.rstrip().splitlines() if previous_report.strip() else [
         "IPTV channel exclusion log",
-        "Includes explicit US/UK geo-block tags and definitive stream failures.",
+        "Includes geo-blocked feeds, likely non-English regional feeds, and definitive stream failures.",
         "Entries are retained across daily refreshes for manual review.",
     ]
     new_entries = []
@@ -247,7 +290,7 @@ def main() -> None:
 
     print(f"Original channels: {len(channels)}")
     print(f"Kept channels: {len(output_blocks)}")
-    print(f"Excluded (geo-blocked or definitive stream failure): {len(removed)}")
+    print(f"Excluded (geo-blocked, likely non-English, or definitive stream failure): {len(removed)}")
     print(f"Checks: {checked_good} passed, {checked_bad} definitive failures, {checked_unknown} inconclusive")
     print(f"Wrote {OUTPUT_FILE}, {STATE_FILE}, and {REPORT_FILE}.")
 
