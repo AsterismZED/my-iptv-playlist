@@ -40,6 +40,11 @@ This is not audio-language detection. Incorrect or incomplete source metadata
 can allow a non-English feed through, or cause an entry to be missed. The
 country-code list and rules can be refined as examples are identified.
 
+## Manual channel exclusions
+
+ABC News Live 1 through ABC News Live 9 are explicitly excluded from the
+News group and recorded in `broken_channels.txt` with a manual-exclusion reason.
+
 ## Geo-block filtering
 
 Entries explicitly tagged as geo-blocked are excluded when their TVG ID
