@@ -1216,3 +1216,51 @@ URL: https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 Channel: Nigbati (720p) [Not 24/7]
 Reason: HTTP 404
 URL: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
+
+Refresh: 2026-12-29 17:34 UTC
+New exclusions:
+Channel: CBS News 24/7 (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+Channel: CBS News Baltimore (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8
+Channel: CBS News Bay Area (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8
+Channel: CBS News Boston (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8
+Channel: CBS News Chicago (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+Channel: CBS News Colorado (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8
+Channel: CBS News Detroit (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
+Channel: CBS News Los Angeles (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8
+Channel: CBS News Miami (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
+Channel: CBS News Minnesota (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8
+Channel: CBS News New York (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+Channel: CBS News Philly (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
+Channel: CBS News Pittsburgh (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+Channel: CBS News Sacramento (720p)
+Reason: Manually excluded regional CBS News feed
+URL: https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
+Channel: Channel 10 (United States) (720p)
+Reason: HTTP 404
+URL: https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
