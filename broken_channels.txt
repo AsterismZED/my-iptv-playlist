@@ -1267,3 +1267,6 @@ URL: https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3
 
 Refresh: 2026-12-29 17:39 UTC
 No new exclusions this refresh.
+
+Refresh: 2026-12-29 17:43 UTC
+No new exclusions this refresh.
