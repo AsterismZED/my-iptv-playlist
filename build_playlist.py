@@ -41,6 +41,7 @@ NON_ENGLISH_MARKETS = {
 }
 TVG_ID_RE = re.compile(r'(?i)tvg-id="([^"]+)"')
 ENGLISH_FEED_RE = re.compile(r'(?i)(?:@(?:GB|UK)(?:\b|$)|\b(?:English|ENG)\b)')
+ABC_NEWS_LIVE_RE = re.compile(r'^ABC News Live ([1-9])(?:\b|$)', re.IGNORECASE)
 
 DIRECT_GROUPS = {
     "business": "Business", "animation": "Animation", "comedy": "Comedy",
@@ -86,6 +87,13 @@ def geo_blocked_reason(header: str) -> str | None:
 def channel_name(header: str) -> str:
     """Extract the display name after the final EXTINF attribute separator."""
     return header.rsplit(",", 1)[-1].strip()
+
+
+def manual_exclusion_reason(header: str) -> str | None:
+    """Exclude specifically requested ABC News Live numbered streams 1 through 9."""
+    if ABC_NEWS_LIVE_RE.match(channel_name(header)):
+        return "Manually excluded channel (ABC News Live 1-9)"
+    return None
 
 
 def non_english_reason(header: str) -> str | None:
@@ -210,7 +218,7 @@ def main() -> None:
             else:
                 header = header[:comma] + f' group-title="{group}"' + header[comma:]
         block[0] = header
-        channels.append((block, stream_url, header, geo_blocked_reason(header), non_english_reason(header)))
+        channels.append((block, stream_url, header, manual_exclusion_reason(header), geo_blocked_reason(header), non_english_reason(header)))
 
     print(f"Checking {len(urls)} unique stream URLs using up to {MAX_WORKERS} workers...")
     results = {}
@@ -230,8 +238,11 @@ def main() -> None:
     counts = Counter()
     checked_bad = checked_good = checked_unknown = 0
 
-    for block, stream_url, header, geo_reason, language_reason in channels:
+    for block, stream_url, header, manual_reason, geo_reason, language_reason in channels:
         name = channel_name(header)
+        if manual_reason:
+            removed.append((name, stream_url or "No stream URL", manual_reason))
+            continue
         if geo_reason:
             removed.append((name, stream_url or "No stream URL", geo_reason))
             continue
@@ -272,7 +283,7 @@ def main() -> None:
     previous_report = REPORT_FILE.read_text(encoding="utf-8") if REPORT_FILE.exists() else ""
     report = previous_report.rstrip().splitlines() if previous_report.strip() else [
         "IPTV channel exclusion log",
-        "Includes geo-blocked feeds, likely non-English regional feeds, and definitive stream failures.",
+        "Includes manually excluded channels, geo-blocked feeds, likely non-English regional feeds, and definitive stream failures.",
         "Entries are retained across daily refreshes for manual review.",
     ]
     new_entries = []
@@ -290,7 +301,7 @@ def main() -> None:
 
     print(f"Original channels: {len(channels)}")
     print(f"Kept channels: {len(output_blocks)}")
-    print(f"Excluded (geo-blocked, likely non-English, or definitive stream failure): {len(removed)}")
+    print(f"Excluded (manual, geo-blocked, likely non-English, or definitive stream failure): {len(removed)}")
     print(f"Checks: {checked_good} passed, {checked_bad} definitive failures, {checked_unknown} inconclusive")
     print(f"Wrote {OUTPUT_FILE}, {STATE_FILE}, and {REPORT_FILE}.")
 
