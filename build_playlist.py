@@ -42,6 +42,7 @@ NON_ENGLISH_MARKETS = {
 TVG_ID_RE = re.compile(r'(?i)tvg-id="([^"]+)"')
 ENGLISH_FEED_RE = re.compile(r'(?i)(?:@(?:GB|UK)(?:\b|$)|\b(?:English|ENG)\b)')
 ABC_NEWS_LIVE_RE = re.compile(r'^ABC News Live ([1-9])(?:\b|$)', re.IGNORECASE)
+CBS_LOCAL_NEWS_RE = re.compile(r"^CBS News (?!24/7\\b).+", re.IGNORECASE)
 
 DIRECT_GROUPS = {
     "business": "Business", "animation": "Animation", "comedy": "Comedy",
@@ -91,8 +92,11 @@ def channel_name(header: str) -> str:
 
 def manual_exclusion_reason(header: str) -> str | None:
     """Exclude specifically requested ABC News Live numbered streams 1 through 9."""
-    if ABC_NEWS_LIVE_RE.match(channel_name(header)):
+    name = channel_name(header)
+    if ABC_NEWS_LIVE_RE.match(name):
         return "Manually excluded channel (ABC News Live 1-9)"
+    if CBS_LOCAL_NEWS_RE.match(name):
+        return "Manually excluded regional CBS News feed"
     return None
 
 
