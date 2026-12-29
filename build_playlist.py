@@ -42,7 +42,7 @@ NON_ENGLISH_MARKETS = {
 TVG_ID_RE = re.compile(r'(?i)tvg-id="([^"]+)"')
 ENGLISH_FEED_RE = re.compile(r'(?i)(?:@(?:GB|UK)(?:\b|$)|\b(?:English|ENG)\b)')
 ABC_NEWS_LIVE_RE = re.compile(r'^ABC News Live ([1-9])(?:\b|$)', re.IGNORECASE)
-CBS_LOCAL_NEWS_RE = re.compile(r"^CBS News (?!24/7\\b).+", re.IGNORECASE)
+CBS_LOCAL_NEWS_RE = re.compile(r"^CBS News (?!24/7(?:\s|$)).+", re.IGNORECASE)
 
 DIRECT_GROUPS = {
     "business": "Business", "animation": "Animation", "comedy": "Comedy",
