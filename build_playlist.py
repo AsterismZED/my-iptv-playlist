@@ -41,7 +41,7 @@ NON_ENGLISH_MARKETS = {
 }
 TVG_ID_RE = re.compile(r'(?i)tvg-id="([^"]+)"')
 ENGLISH_FEED_RE = re.compile(r'(?i)(?:@(?:GB|UK)(?:\b|$)|\b(?:English|ENG)\b)')
-ABC_NEWS_LIVE_RE = re.compile(r'^ABC News Live ([1-9])(?:\b|$)', re.IGNORECASE)
+ABC_NEWS_LIVE_RE = re.compile(r'^ABC News Live (?:[1-9]|10)(?:\b|$)', re.IGNORECASE)
 CBS_LOCAL_NEWS_RE = re.compile(r"^CBS News (?!24/7(?:\s|$)).+", re.IGNORECASE)
 
 DIRECT_GROUPS = {
@@ -283,24 +283,55 @@ def main() -> None:
     )
     STATE_FILE.write_text(json.dumps(new_state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
-    # Keep a cumulative, de-duplicated audit log so earlier removals remain reviewable.
+    # Keep a cumulative exclusion history and record when a channel returns.
     previous_report = REPORT_FILE.read_text(encoding="utf-8") if REPORT_FILE.exists() else ""
     report = previous_report.rstrip().splitlines() if previous_report.strip() else [
         "IPTV channel exclusion log",
         "Includes manually excluded channels, geo-blocked feeds, likely non-English regional feeds, and definitive stream failures.",
-        "Entries are retained across daily refreshes for manual review.",
+        "Exclusions are retained as history; restorations are recorded when a previously excluded channel returns.",
     ]
-    new_entries = []
-    for name, url, reason in removed:
-        entry = f"Channel: {name}\nReason: {reason}\nURL: {url}"
-        if entry not in previous_report:
-            new_entries.append(entry)
+
+    # Reconstruct the latest known status for each channel/URL from chronological log events.
+    history = []
+    for match in re.finditer(r"(?m)^Channel: (.*?)\nReason: (.*?)\nURL: (.*?)\s*$", previous_report):
+        history.append((match.start(), (match.group(1), match.group(3)), "excluded"))
+    for match in re.finditer(r"(?m)^RESTORED: (.*?) \| URL: (.*?)$", previous_report):
+        history.append((match.start(), (match.group(1), match.group(2)), "restored"))
+    latest_status = {}
+    for _, key, status in sorted(history, key=lambda item: item[0]):
+        latest_status[key] = status
+
+    current_removed = {(name, url): reason for name, url, reason in removed}
+    current_kept = {
+        (channel_name(header), stream_url)
+        for block, stream_url, header, manual_reason, geo_reason, language_reason in channels
+        if stream_url and not manual_reason and not geo_reason and not language_reason
+        and not (results.get(stream_url, ("unknown", ""))[0] == "bad"
+                 and int(previous.get(stream_url, {}).get("failures", 0)) + 1 >= FAILURES_BEFORE_REMOVAL)
+    }
+
+    new_exclusions = [
+        (name, url, reason)
+        for (name, url), reason in current_removed.items()
+        if latest_status.get((name, url)) != "excluded"
+    ]
+    restored_channels = [
+        (name, url)
+        for name, url in current_kept
+        if latest_status.get((name, url)) == "excluded"
+    ]
 
     report.extend(["", f"Refresh: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}"])
-    if new_entries:
-        report.extend(["New exclusions:"] + new_entries)
-    else:
-        report.append("No new exclusions this refresh.")
+    if new_exclusions:
+        report.append("New exclusions:")
+        for name, url, reason in sorted(new_exclusions):
+            report.extend([f"Channel: {name}", f"Reason: {reason}", f"URL: {url}"])
+    if restored_channels:
+        report.append("Restored channels:")
+        for name, url in sorted(restored_channels):
+            report.append(f"RESTORED: {name} | URL: {url}")
+    if not new_exclusions and not restored_channels:
+        report.append("No new exclusions or restorations this refresh.")
     REPORT_FILE.write_text("\n".join(report).rstrip() + "\n", encoding="utf-8")
 
     print(f"Original channels: {len(channels)}")
