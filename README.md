@@ -42,11 +42,13 @@ country-code list and rules can be refined as examples are identified.
 
 ## Manual channel exclusions
 
-ABC News Live 1 through ABC News Live 9 are explicitly excluded from the
+ABC News Live 1 through ABC News Live 10 are explicitly excluded from the
 News group. Regional CBS News feeds with a location appended to the channel
 name (for example, Baltimore, Bay Area, Boston, Chicago, or Los Angeles) are
 also excluded. The general `CBS News 24/7` feed is retained. Manual exclusions
-are recorded in `broken_channels.txt` with the reason for removal.
+are recorded in `broken_channels.txt` with the reason for removal. When a channel
+previously listed as excluded reappears in the generated playlist, the log adds
+a `RESTORED` entry. If it is excluded again later, a new exclusion event is logged.
 
 ## Geo-block filtering
 
