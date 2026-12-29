@@ -1150,3 +1150,27 @@ URL: http://91.235.165.117:8001/play/a08h/index.m3u8
 Channel: World Harvest TV (360p)
 Reason: HTTP 404
 URL: https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
+
+Refresh: 2026-12-29 05:09 UTC
+New exclusions:
+Channel: Comedy Central (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8
+Channel: Dublin Community Television (1080p) [Not 24/7]
+Reason: HTTP 404
+URL: https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
+Channel: EAC News TV
+Reason: HTTP 404
+URL: https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
+Channel: HGPTV (720p) [Not 24/7]
+Reason: HTTP 404
+URL: https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8
+Channel: Public 4K TV HD
+Reason: connection refused
+URL: http://103.180.240.141:8080/hls/main1/playlist.m3u8
+Channel: Resurrection TV (720p)
+Reason: HTTP 404
+URL: https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
+Channel: Wazobia Max TV Port-Harcourt (720p)
+Reason: HTTP 404
+URL: https://wazobia.live:8333/channel/wmaxph.m3u8
