@@ -1270,3 +1270,61 @@ No new exclusions this refresh.
 
 Refresh: 2026-12-29 17:43 UTC
 No new exclusions this refresh.
+
+Refresh: 2026-12-30 04:03 UTC
+New exclusions:
+Channel: ABC News Live 10 (1080p)
+Reason: Manually excluded channel (ABC News Live 1-9)
+URL: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+Channel: CBC TV8 (1080p) [Not 24/7]
+Reason: HTTP 404
+URL: https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
+Channel: CTV (Canada) CFTO-DT (720p)
+Reason: HTTP 404
+URL: http://stream.cammonitorplus.net/1712/index.m3u8
+Channel: CTV 2 Atlantic (720p)
+Reason: HTTP 404
+URL: http://stream.cammonitorplus.net/1731/index.m3u8
+Channel: Fox West (720p)
+Reason: HTTP 404
+URL: http://stream.cammonitorplus.net/1799/index.m3u8
+Channel: MTV Guyana (1080p) [Not 24/7]
+Reason: HTTP 404
+URL: https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
+Channel: NBC (1080p)
+Reason: HTTP 404
+URL: http://stream.cammonitorplus.net/1785/index.m3u8
+Channel: NBC West (720p)
+Reason: HTTP 404
+URL: http://stream.cammonitorplus.net/1800/index.m3u8
+Channel: Salvation TV (Nigeria) (576p)
+Reason: HTTP 404
+URL: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8
+Channel: WANF 46.1 (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
+Restored channels:
+RESTORED: AMG TV (1080p) | URL: https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
+RESTORED: Amazing Discoveries TV (720p) | URL: https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+RESTORED: CBS News 24/7 (720p) | URL: https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+RESTORED: CLTV 36 (720p) [Not 24/7] | URL: https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
+RESTORED: Capuchin TV | URL: https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
+RESTORED: Channel 10 (United States) (720p) | URL: https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
+RESTORED: CityTV San Diego (360p) | URL: https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/sandiego/G1826_005/playlist.m3u8
+RESTORED: Da Vinci Asia Vietnam (1080p) | URL: https://vmttv.dpdns.org/tv360?id=davinci-hd
+RESTORED: Dublin Community Television (1080p) [Not 24/7] | URL: https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
+RESTORED: ERi-TV 1 (576p) | URL: https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
+RESTORED: Guardian Talk Radio (1080p) | URL: https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8
+RESTORED: JEMR TV (1080p) [Geo-blocked] | URL: https://tv.webmedialive.com/jmrtv/live/playlist.m3u8
+RESTORED: Motorvision | URL: https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+RESTORED: NACTV | URL: https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
+RESTORED: Nigbati (720p) [Not 24/7] | URL: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
+RESTORED: People Are Awesome (1080p) | URL: https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
+RESTORED: Rocky Hill Channel 16 (480p) | URL: https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8
+RESTORED: Spirit TV (720p) [Not 24/7] | URL: https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+RESTORED: Toonami Aftermath (480p) | URL: http://api.toonamiaftermath.com:3000/est/playlist.m3u8
+RESTORED: Toronto 360 TV (720p) [Not 24/7] | URL: http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
+RESTORED: Wazobia Max TV Port-Harcourt (720p) | URL: https://wazobia.live:8333/channel/wmaxph.m3u8
+RESTORED: World Harvest TV (360p) | URL: https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
+RESTORED: YOUNIB Media TV (720p) [Not 24/7] | URL: https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
+RESTORED: Zainabia Channel | URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
