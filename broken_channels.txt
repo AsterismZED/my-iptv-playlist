@@ -1328,3 +1328,104 @@ RESTORED: Wazobia Max TV Port-Harcourt (720p) | URL: https://wazobia.live:8333/c
 RESTORED: World Harvest TV (360p) | URL: https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 RESTORED: YOUNIB Media TV (720p) [Not 24/7] | URL: https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8
 RESTORED: Zainabia Channel | URL: https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+
+Refresh: 2026-12-31 04:02 UTC
+New exclusions:
+Channel: ATXN1 (1080p)
+Reason: DNS lookup failed
+URL: https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
+Channel: ATXN2 (1080p)
+Reason: DNS lookup failed
+URL: https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
+Channel: ATXN3 (1080p)
+Reason: DNS lookup failed
+URL: https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8
+Channel: Alpha Digital (480p)
+Reason: HTTP 404
+URL: https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
+Channel: Asian Culture TV (1080p)
+Reason: HTTP 404
+URL: https://cdn.vegasplus.us/vegas/actv/playlist.m3u8
+Channel: DD Assam (576p)
+Reason: HTTP 404
+URL: https://fta.ektv.in/live/672/master.m3u8
+Channel: DD Mizoram (576p)
+Reason: HTTP 404
+URL: https://fta.ektv.in/live/381/master.m3u8
+Channel: Da Vinci Asia Vietnam (1080p)
+Reason: HTTP 404
+URL: https://vmttv.dpdns.org/tv360?id=davinci-hd
+Channel: Discovery Channel (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
+Channel: DocuBox Romania (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
+Channel: E! (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
+Channel: ERi-TV 1 (576p)
+Reason: HTTP 404
+URL: https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
+Channel: FilAmTV Network (1080p)
+Reason: HTTP 404
+URL: https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
+Channel: Film4 (United Kingdom) (576p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
+Channel: HSTV (720p)
+Reason: HTTP 404
+URL: https://live.castmaxcloud.com/live/hstv.m3u8
+Channel: Hornbill TV (576p)
+Reason: HTTP 404
+URL: https://fta.ektv.in/live/710/master.m3u8
+Channel: Jamaica Travel Channel (720p)
+Reason: HTTP 404
+URL: https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
+Channel: JimJam (Hungary)
+Reason: Likely non-English regional feed (Hungary; tvg-id .hu)
+URL: http://88.212.7.14/live/jim_jam_hun/index.m3u8
+Channel: JimJam (Romania) (576i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
+Channel: MTV (Taiwan)
+Reason: Likely non-English regional feed (Taiwan; tvg-id .tw)
+URL: http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
+Channel: National Geographic (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
+Channel: Noursat English (576p)
+Reason: HTTP 404
+URL: https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+Channel: People Are Awesome (1080p)
+Reason: HTTP 404
+URL: https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
+Channel: SkyShowtime 2 (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
+Channel: TV3 (Ghana) (1080p)
+Reason: HTTP 404
+URL: https://cdn.adesaplus.com/TV3/index.m3u8
+Channel: The Islamic Network (720p)
+Reason: HTTP 404
+URL: https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
+Channel: Viasat Explore (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
+Channel: Viasat History (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
+Channel: Viasat Nature (Romania) HD (1080i)
+Reason: Likely non-English regional feed (Romania; tvg-id .ro)
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
+Channel: Wazobia Max TV Port-Harcourt (720p)
+Reason: HTTP 404
+URL: https://wazobia.live:8333/channel/wmaxph.m3u8
+Restored channels:
+RESTORED: CBC TV8 (1080p) [Not 24/7] | URL: https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
+RESTORED: Hala London (1080p) | URL: https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+RESTORED: MTV Guyana (1080p) [Not 24/7] | URL: https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
+RESTORED: Mindanow Network (1080p) | URL: https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
+RESTORED: Salvation TV (Nigeria) (576p) | URL: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8
+RESTORED: VTV1 HD (720p) | URL: https://dethich.pw/vtv1/index.m3u8
+RESTORED: WIMN-TV (1080p) [Not 24/7] | URL: https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
