@@ -1429,3 +1429,115 @@ RESTORED: Mindanow Network (1080p) | URL: https://cdn.vegasplus.us/vegas/mmn01/p
 RESTORED: Salvation TV (Nigeria) (576p) | URL: https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8
 RESTORED: VTV1 HD (720p) | URL: https://dethich.pw/vtv1/index.m3u8
 RESTORED: WIMN-TV (1080p) [Not 24/7] | URL: https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
+
+Refresh: 2027-01-01 04:05 UTC
+New exclusions:
+Channel: Adinkra TV (1080p)
+Reason: HTTP 404
+URL: https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
+Channel: Amazing Discoveries TV (720p)
+Reason: HTTP 404
+URL: https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+Channel: BBC Earth Romania HD (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
+Channel: BBC First Romania (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
+Channel: CAN TV19 (1080p)
+Reason: HTTP 404
+URL: https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8
+Channel: CAN TV21 (1080p)
+Reason: HTTP 404
+URL: https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
+Channel: CAN TV27 (1080p)
+Reason: HTTP 404
+URL: https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
+Channel: CAN TV36 (1080p)
+Reason: HTTP 404
+URL: https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
+Channel: CBS KCTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8
+Channel: CBS KWCH-DT (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8
+Channel: CBS WBTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
+Channel: CBS WOIO (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8
+Channel: Catholic Faith Network (720p)
+Reason: HTTP 404
+URL: https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8
+Channel: Disney Channel (Israel)
+Reason: Likely non-English regional feed (Israel; tvg-id .il)
+URL: http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8
+Channel: Disney Junior (Israel)
+Reason: Likely non-English regional feed (Israel; tvg-id .il)
+URL: http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8
+Channel: Diva (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
+Channel: Fox KPTV (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8
+Channel: Fox WFLD (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
+Channel: KRC TV
+Reason: HTTP 404
+URL: https://channels.ad-ug.com/live/ch03/index.m3u8
+Channel: MISA TV English (576i)
+Reason: HTTP 404
+URL: https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
+Channel: NBC WWBT (1080p) [Geo-blocked]
+Reason: Geo-blocked channel with US tvg-id
+URL: https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
+Channel: Nick Jr. (Bulgaria)
+Reason: Likely non-English regional feed (Bulgaria; tvg-id .bg)
+URL: http://212.70.131.37:8000/play/a01t
+Channel: Nick Jr. (Israel)
+Reason: Likely non-English regional feed (Israel; tvg-id .il)
+URL: http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8
+Channel: PBO (Philippines) (576p)
+Reason: Likely non-English regional feed (Philippines; tvg-id .ph)
+URL: http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+Channel: Pardesi TV (720p)
+Reason: HTTP 404
+URL: http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
+Channel: SkyShowtime 1 (1080i)
+Reason: HTTP 404
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
+Channel: TVC (Nigeria) (1080p)
+Reason: connection refused
+URL: https://tvce.gridpapaservers.com/TVCSEPT/ngrp:myStream_all/playlist.m3u8
+Channel: TVS Mainstreet (360p) [Not 24/7]
+Reason: HTTP 404
+URL: https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8
+Channel: TVS Television Network (480p)
+Reason: HTTP 404
+URL: https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8
+Channel: Tele Regency TV (576p)
+Reason: HTTP 404
+URL: https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
+Channel: WATC-DT 57.2 (720p)
+Reason: HTTP 404
+URL: https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8
+Channel: iFilm English
+Reason: HTTP 404
+URL: https://live.presstv.co.uk/hls/ifilmen.m3u8
+Restored channels:
+RESTORED: Asian Culture TV (1080p) | URL: https://cdn.vegasplus.us/vegas/actv/playlist.m3u8
+RESTORED: DD Assam (576p) | URL: https://fta.ektv.in/live/672/master.m3u8
+RESTORED: DD Mizoram (576p) | URL: https://fta.ektv.in/live/381/master.m3u8
+RESTORED: DocuBox Romania (1080i) | URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
+RESTORED: FilAmTV Network (1080p) | URL: https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
+RESTORED: HSTV (720p) | URL: https://live.castmaxcloud.com/live/hstv.m3u8
+RESTORED: Hornbill TV (576p) | URL: https://fta.ektv.in/live/710/master.m3u8
+RESTORED: Lixdof TV (720p) | URL: https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
+RESTORED: People Are Awesome (1080p) | URL: https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
+RESTORED: Resurrection TV (720p) | URL: https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
+RESTORED: TV3 (Ghana) (1080p) | URL: https://cdn.adesaplus.com/TV3/index.m3u8
+RESTORED: Wazobia Max TV Port-Harcourt (720p) | URL: https://wazobia.live:8333/channel/wmaxph.m3u8
