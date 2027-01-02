@@ -1541,3 +1541,76 @@ RESTORED: People Are Awesome (1080p) | URL: https://mumbai-edge.smartplaytv.in/P
 RESTORED: Resurrection TV (720p) | URL: https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
 RESTORED: TV3 (Ghana) (1080p) | URL: https://cdn.adesaplus.com/TV3/index.m3u8
 RESTORED: Wazobia Max TV Port-Harcourt (720p) | URL: https://wazobia.live:8333/channel/wmaxph.m3u8
+
+Refresh: 2027-01-02 03:58 UTC
+New exclusions:
+Channel: Capuchin TV
+Reason: HTTP 404
+URL: https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
+Channel: Cartoon Network (United States)
+Reason: HTTP 404
+URL: http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8
+Channel: Citytv
+Reason: HTTP 404
+URL: http://204.15.194.229:5004/auto/v57.1
+Channel: Disney International HD (1080p)
+Reason: HTTP 404
+URL: http://58.147.140.106:8000/play/a0bi/index.m3u8
+Channel: Dream TV (480p)
+Reason: HTTP 404
+URL: https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
+Channel: Extrema TV (United States) (720p)
+Reason: HTTP 404
+URL: http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+Channel: FORT TV (480p)
+Reason: HTTP 404
+URL: https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
+Channel: HBO (United States) (720p)
+Reason: HTTP 404
+URL: http://tvsen7.aynascope.net/hbo/index.m3u8
+Channel: HSTV (720p)
+Reason: HTTP 404
+URL: https://live.castmaxcloud.com/live/hstv.m3u8
+Channel: Hala London (1080p)
+Reason: HTTP 404
+URL: https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+Channel: Lake Havasu City 4 (360p)
+Reason: HTTP 404
+URL: https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8
+Channel: MERU TV (720p) [Not 24/7]
+Reason: HTTP 404
+URL: https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
+Channel: MTV Guyana (1080p) [Not 24/7]
+Reason: HTTP 404
+URL: https://stream.mtvgy.com/mtvguyana/index.fmp4.m3u8
+Channel: Marosvasarhelyi Radio Romania (576p)
+Reason: HTTP 404
+URL: https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
+Channel: Mindanow Network (1080p)
+Reason: HTTP 404
+URL: https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
+Channel: More4 (576p) [Geo-blocked]
+Reason: Geo-blocked channel with UK tvg-id
+URL: https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
+Channel: Motorvision
+Reason: HTTP 404
+URL: https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+Channel: OCN TV
+Reason: HTTP 404
+URL: https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
+Channel: Pop (United States)
+Reason: HTTP 404
+URL: http://85.237.89.70:9590/uk-s/POP/index.m3u8
+Channel: QTV Gambia (720p) [Not 24/7]
+Reason: HTTP 404
+URL: https://player.qtv.gm/hls/live.stream.m3u8
+Channel: Resurrection TV (720p)
+Reason: HTTP 404
+URL: https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
+Restored channels:
+RESTORED: MISA TV English (576i) | URL: https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8
+RESTORED: TVS Mainstreet (360p) [Not 24/7] | URL: https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8
+RESTORED: TVS Television Network (480p) | URL: https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8
+RESTORED: Tele Regency TV (576p) | URL: https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
+RESTORED: The Islamic Network (720p) | URL: https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
+RESTORED: iFilm English | URL: https://live.presstv.co.uk/hls/ifilmen.m3u8
